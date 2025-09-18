@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": "9889",
+      "name": "Macbook Air 2025",
+      "price": "83,990",
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/71CjP9jmqZL._SX679_.jpg",
+      "description": "Apple 2025 MacBook Air (13-inch, Apple M4 chip with 10-core CPU and 8-core GPU, 16GB Unified Memory, 256GB) - Midnight"
+    },
+    {
+      "id": "1885",
+      "name": "Apple iPad 11",
+      "price": "32,900",
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/61kMIKm23VL._SX522_.jpg",
+      "description": "Apple iPad 11″: A16 chip, 27.69 cm (11″) Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Blue"
+    },
+    {
+      "id": "f135",
+      "name": "pens",
+      "price": "269",
+      "category": "stationary",
+      "image": "https://m.media-amazon.com/images/I/81C1kDwAwOL._SX569_.jpg",
+      "description": "SAMVARDHAN Pastel Gel Pens Highlighter Set, Aesthetic School Supplies 5PCS Retractable Blue Ink Pens with 1PCS Highlighter, 0.5mm Fine Points for School Writing Planner Marker (Green"
+    },
+    {
+      "id": "b718",
+      "name": "Mirror",
+      "price": "403",
+      "category": "home",
+      "image": "https://rukminim2.flixcart.com/image/1200/1200/xif0q/mirror/d/r/m/frameless-semi-curved-1-9-inch-by-18-inch-no-screw-easy-stick-original-imah3ysh3zpu2hzk.jpeg",
+      "description": "Rworld 9\"INCH BY 18\" INCH.. No screw , Easy stick , Long oval Bathroom Mirror (Oval) Bathroom Mirror  (Semi Curved)\n"
+    }
+  ]
+}
